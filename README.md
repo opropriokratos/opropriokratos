@@ -13,9 +13,9 @@
 
 ## ⏱️ Coding Activity
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-301%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-305%20hrs%2015%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-345%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-351%20hrs%2051%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -23,7 +23,7 @@
 
 > 📦 86.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,094 Contributions in the Year 2026
+> 🏆 1,099 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -31,6 +31,79 @@
  > 
 > 🔑 13 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                463 commits         ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
+🌆 Daytime                646 commits         █████████░░░░░░░░░░░░░░░░   35.38 % 
+🌃 Evening                607 commits         ████████░░░░░░░░░░░░░░░░░   33.24 % 
+🌙 Night                  110 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   347 commits         █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
+Tuesday                  309 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
+Wednesday                352 commits         █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
+Thursday                 278 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
+Friday                   211 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Saturday                 135 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Sunday                   194 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: America/Sao_Paulo
+
+💬 Programming Languages: 
+Markdown                 14 hrs 39 mins      █████████████░░░░░░░░░░░░   52.79 % 
+Other                    8 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   29.30 % 
+JavaScript               1 hr 43 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
+PowerShell               54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+HTML                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+
+🔥 Editors: 
+Claude Code              23 hrs 3 mins       █████████████████████░░░░   82.99 % 
+Antigravity CLI          4 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.95 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🐱‍💻 Projects: 
+NORTPRIMECRED            10 hrs 45 mins      ██████████░░░░░░░░░░░░░░░   38.74 % 
+book-to-skill            9 hrs 41 mins       █████████░░░░░░░░░░░░░░░░   34.87 % 
+root-kratos              3 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
+prospeccao               56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+convite-casamento        43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
+
+💻 Operating System: 
+Windows                  27 hrs 46 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 27 hrs 46 mins (100.0%)
+
+✍️ 3,155 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 8,371,261 Input Tokens, 1,281,057 Output Tokens
+
+💵 $101.11 Estimated AI Cost This Week
+
+🧠 130 AI Sessions, 661 AI Prompts
+
+Opus                     3,161 lines         █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 1,165 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
+```
+
 **I Mostly Code in TypeScript** 
 
 ```text
@@ -48,7 +121,7 @@ Python                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 06:31:29 UTC
+ Last Updated on 29/11/2026 05:50:56 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
