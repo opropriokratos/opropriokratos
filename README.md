@@ -21,7 +21,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 90.7 kB Used in GitHub's Storage 
+> 📦 91.1 kB Used in GitHub's Storage 
  > 
 > 🏆 1,142 Contributions in the Year 2026
  > 
@@ -31,14 +31,87 @@
  > 
 > 🔑 14 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                475 commits         ██████░░░░░░░░░░░░░░░░░░░   25.43 % 
+🌆 Daytime                662 commits         █████████░░░░░░░░░░░░░░░░   35.44 % 
+🌃 Evening                621 commits         ████████░░░░░░░░░░░░░░░░░   33.24 % 
+🌙 Night                  110 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.89 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   351 commits         █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Tuesday                  321 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+Wednesday                365 commits         █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
+Thursday                 280 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+Friday                   216 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Saturday                 137 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.33 % 
+Sunday                   198 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: America/Sao_Paulo
+
+💬 Programming Languages: 
+Markdown                 11 hrs 41 mins      ███████████████████░░░░░░   77.08 % 
+Other                    1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
+HTML                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+SQL                      41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
+TypeScript               25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+
+🔥 Editors: 
+Claude Code              10 hrs 43 mins      ██████████████████░░░░░░░   70.75 % 
+Antigravity CLI          4 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   29.07 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🐱‍💻 Projects: 
+NORTPRIMECRED            9 hrs 42 mins       ████████████████░░░░░░░░░   64.00 % 
+book-to-skill            2 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
+marca-pessoal            1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
+fabrica-agil             19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+linkedin                 18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+
+💻 Operating System: 
+Windows                  15 hrs 9 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 15 hrs 9 mins (100.0%)
+
+✍️ 1,594 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 4,218,260 Input Tokens, 619,678 Output Tokens
+
+💵 $49.65 Estimated AI Cost This Week
+
+🧠 89 AI Sessions, 408 AI Prompts
+
+Opus                     1,594 lines         █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 967 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
+```
+
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               9 repos             ████████████░░░░░░░░░░░░░   50.00 % 
-HTML                     4 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
-JavaScript               3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-PLpgSQL                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-Python                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+TypeScript               10 repos            █████████████░░░░░░░░░░░░   52.63 % 
+HTML                     4 repos             █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
+Python                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+JavaScript               2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+PLpgSQL                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 ```
 
 
@@ -48,7 +121,7 @@ Python                   1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 06:16:32 UTC
+ Last Updated on 06/12/2026 06:01:25 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
