@@ -13,9 +13,9 @@
 
 ## ⏱️ Coding Activity
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-318%20hrs%2052%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-318%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-366%20hrs%2053%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-367%20hrs-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -58,49 +58,49 @@ Sunday                   198 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Markdown                 11 hrs 41 mins      ███████████████████░░░░░░   77.08 % 
-Other                    1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
-HTML                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
-SQL                      41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
-TypeScript               25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+Markdown                 9 hrs 20 mins       ████████████████████░░░░░   78.35 % 
+HTML                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+SQL                      41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+Other                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
+TypeScript               25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 43 mins      ██████████████████░░░░░░░   70.75 % 
-Antigravity CLI          4 hrs 24 mins       ███████░░░░░░░░░░░░░░░░░░   29.07 % 
-Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Claude Code              9 hrs 15 mins       ███████████████████░░░░░░   77.56 % 
+Antigravity CLI          2 hrs 39 mins       ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-NORTPRIMECRED            9 hrs 42 mins       ████████████████░░░░░░░░░   64.00 % 
-book-to-skill            2 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
-marca-pessoal            1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
-fabrica-agil             19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
-linkedin                 18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+NORTPRIMECRED            7 hrs 32 mins       ████████████████░░░░░░░░░   63.20 % 
+marca-pessoal            1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
+book-to-skill            1 hr 37 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+fabrica-agil             19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
+linkedin                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 
 💻 Operating System: 
-Windows                  15 hrs 9 mins       █████████████████████████   100.00 % 
+Windows                  11 hrs 55 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 9 mins (100.0%)
+⏱ AI Coding Time: 11 hrs 55 mins (100.0%)
 
-✍️ 1,594 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,206 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,218,260 Input Tokens, 619,678 Output Tokens
+🔤 3,800,491 Input Tokens, 554,921 Output Tokens
 
-💵 $49.65 Estimated AI Cost This Week
+💵 $45.48 Estimated AI Cost This Week
 
-🧠 89 AI Sessions, 408 AI Prompts
+🧠 75 AI Sessions, 315 AI Prompts
 
-Opus                     1,594 lines         █████████████████████████   100.00 % 
+Opus                     2,206 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 967 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📄 Detailed Prompter — average 974 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -121,7 +121,7 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 06:01:25 UTC
+ Last Updated on 07/12/2026 06:30:14 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
