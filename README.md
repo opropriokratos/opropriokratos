@@ -58,46 +58,46 @@ Sunday                   350 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Markdown                 4 hrs 34 mins       ████████████░░░░░░░░░░░░░   48.96 % 
-Other                    2 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
-HTML                     1 hr 51 mins        █████░░░░░░░░░░░░░░░░░░░░   19.97 % 
-Text                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
-JavaScript               11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+Markdown                 4 hrs 25 mins       █████████████░░░░░░░░░░░░   50.46 % 
+Other                    2 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   26.11 % 
+HTML                     1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
+Text                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+JavaScript               11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
 
 🔥 Editors: 
-Claude Code              7 hrs 58 mins       █████████████████████░░░░   85.39 % 
-Antigravity CLI          1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+Claude Code              7 hrs 25 mins       █████████████████████░░░░   84.70 % 
+Antigravity CLI          1 hr 20 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
 
 🐱‍💻 Projects: 
-marca-pessoal            7 hrs 33 mins       ████████████████████░░░░░   81.04 % 
-NORTPRIMECRED            42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.51 % 
-olt-check                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
-opropriokratos           12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
-crm-geladao              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+marca-pessoal            7 hrs 2 mins        ████████████████████░░░░░   80.26 % 
+NORTPRIMECRED            42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+olt-check                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+opropriokratos           12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+crm-geladao              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
 
 💻 Operating System: 
-Windows                  9 hrs 20 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 46 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 20 mins (100.0%)
+⏱ AI Coding Time: 8 hrs 46 mins (100.0%)
 
-✍️ 3,056 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,384 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,319,434 Input Tokens, 586,960 Output Tokens
+🔤 3,916,170 Input Tokens, 523,504 Output Tokens
 
-💵 $56.40 Estimated AI Cost This Week
+💵 $50.27 Estimated AI Cost This Week
 
-🧠 42 AI Sessions, 205 AI Prompts
+🧠 36 AI Sessions, 188 AI Prompts
 
-Opus                     3,056 lines         █████████████████████████   100.00 % 
+Opus                     2,384 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,449 characters per prompt
+📄 Detailed Prompter — average 1,466 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -119,7 +119,7 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 12:05:14 UTC
+ Last Updated on 14/12/2026 12:53:28 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
