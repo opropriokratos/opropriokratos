@@ -58,41 +58,40 @@ Sunday                   400 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Markdown                 2 hrs 16 mins       ██████████████░░░░░░░░░░░   55.90 % 
-Other                    1 hr 47 mins        ███████████░░░░░░░░░░░░░░   43.94 % 
+Other                    1 hr 30 mins        █████████████████░░░░░░░░   69.44 % 
+Markdown                 39 mins             ████████░░░░░░░░░░░░░░░░░   30.40 % 
 TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 3 mins        █████████████████████████   100.00 % 
+Claude Code              2 hrs 10 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-marca-pessoal            3 hrs 28 mins       █████████████████████░░░░   85.62 % 
-NORTPRIMECRED            21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
-opropriokratos           11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
-book-to-skill            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+marca-pessoal            1 hr 47 mins        █████████████████████░░░░   82.61 % 
+NORTPRIMECRED            21 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.44 % 
+book-to-skill            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
 
 💻 Operating System: 
-Windows                  4 hrs 3 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 10 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 3 mins (100.0%)
+⏱ AI Coding Time: 2 hrs 10 mins (100.0%)
 
-✍️ 535 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 94 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,163,131 Input Tokens, 327,496 Output Tokens
+🔤 1,436,094 Input Tokens, 244,220 Output Tokens
 
-💵 $34.82 Estimated AI Cost This Week
+💵 $24.24 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 47 AI Prompts
+🧠 14 AI Sessions, 22 AI Prompts
 
-Opus                     535 lines           █████████████████████████   100.00 % 
+Opus                     94 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,349 characters per prompt
+📚 Verbose Prompter — average 6,056 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -114,7 +113,7 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 04:15:06 UTC
+ Last Updated on 20/12/2026 04:04:16 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
