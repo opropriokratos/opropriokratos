@@ -13,9 +13,9 @@
 
 ## ⏱️ Coding Activity
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-325%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-325%20hrs%2036%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-377%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-378%20hrs%2042%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -58,41 +58,43 @@ Sunday                   411 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    1 hr 30 mins        █████████████████░░░░░░░░   69.44 % 
-Markdown                 39 mins             ████████░░░░░░░░░░░░░░░░░   30.40 % 
-TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Other                    2 hrs 47 mins       ██████████████████░░░░░░░   71.87 % 
+Markdown                 39 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
+SQL                      16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
+TypeScript               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 10 mins       █████████████████████████   100.00 % 
+Claude Code              3 hrs 52 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-marca-pessoal            1 hr 47 mins        █████████████████████░░░░   82.61 % 
-NORTPRIMECRED            21 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.44 % 
-book-to-skill            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+marca-pessoal            1 hr 47 mins        ████████████░░░░░░░░░░░░░   46.41 % 
+tars                     1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   32.52 % 
+NORTPRIMECRED            47 mins             █████░░░░░░░░░░░░░░░░░░░░   20.54 % 
+book-to-skill            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 
 💻 Operating System: 
-Windows                  2 hrs 10 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 52 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 10 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 52 mins (100.0%)
 
-✍️ 94 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 297 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,436,094 Input Tokens, 244,220 Output Tokens
+🔤 1,800,104 Input Tokens, 319,971 Output Tokens
 
-💵 $24.24 Estimated AI Cost This Week
+💵 $29.37 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 22 AI Prompts
+🧠 17 AI Sessions, 46 AI Prompts
 
-Opus                     94 lines            █████████████████████████   100.00 % 
+Opus                     297 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 6,056 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📚 Verbose Prompter — average 4,827 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -113,7 +115,7 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 21/12/2026 04:23:57 UTC
+ Last Updated on 22/12/2026 05:57:12 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
