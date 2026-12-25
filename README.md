@@ -1,25 +1,56 @@
-Hi there 👋 I'm Victor Hugo!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:1e3a5f,100:f5b841&height=150&section=header" width="100%"/>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F5B841&background=00000000&center=true&vCenter=true&width=700&lines=%24+whoami;victor+hugo+%E2%80%94+noc+analyst+moving+into+soc;%24+tail+-f+alerts.log;wazuh+detections+%C2%B7+mitre+att%26ck+%C2%B7+honeypots)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=f5b841&labelColor=0b1220)](https://www.linkedin.com/in/hugomarinho93/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-0b1220?style=for-the-badge&logo=kaggle&logoColor=f5b841&labelColor=0b1220)](https://www.kaggle.com/opropriokratos)
+[![X](https://img.shields.io/badge/X-0b1220?style=for-the-badge&logo=x&logoColor=f5b841&labelColor=0b1220)](https://x.com/hugomarinho_v)
+
+</div>
+
+---
+
 NOC analyst moving into SOC. I run a production Wazuh SOC and build security tooling with Python.
 
-What I work on:
+## What I work on
+
 - Production Wazuh SOC: custom detection rules mapped to MITRE ATT&CK, alert triage and Linux hardening
 - SSH honeypot and AWS honeytokens that trigger Wazuh alerts
 - AWS CloudTrail logs integrated with Wazuh
 - Detection tests with Atomic Red Team
 - AI-assisted daily alert triage
 
-Security projects on Kaggle:
-- Triaging Wazuh alerts with Gemma: SOC alert triage with fixed rules plus an open LLM, tested against Atomic Red Team attacks
-  https://www.kaggle.com/code/opropriokratos/triaging-wazuh-alerts-with-gemma
-- Detecting WhatsApp Scams in Portuguese: comparing models to detect scam messages, with an open dataset
-  https://www.kaggle.com/code/opropriokratos/detecting-whatsapp-scams-in-portuguese
-- Profile: https://www.kaggle.com/opropriokratos
+## Security projects on Kaggle
 
-Open source (open pull requests):
+- [Triaging Wazuh alerts with Gemma](https://www.kaggle.com/code/opropriokratos/triaging-wazuh-alerts-with-gemma): SOC alert triage with fixed rules plus an open LLM, tested against Atomic Red Team attacks
+- [Detecting WhatsApp Scams in Portuguese](https://www.kaggle.com/code/opropriokratos/detecting-whatsapp-scams-in-portuguese): comparing models to detect scam messages, with an open dataset
+
+## Open source (open pull requests)
+
 - Wazuh, rootcheck false positives: https://github.com/wazuh/wazuh/pull/42354
 - Wazuh, SCA check for cron.allow: https://github.com/wazuh/wazuh/pull/42320
 
-Stack: Wazuh, Zabbix, Grafana, Linux, Python, AWS, PostgreSQL, TypeScript
+## Stack
+
+![Wazuh](https://img.shields.io/badge/Wazuh-0b1220?style=flat-square&logo=wazuh&logoColor=f5b841&labelColor=0b1220)
+![Zabbix](https://img.shields.io/badge/Zabbix-0b1220?style=flat-square&logo=zabbix&logoColor=f5b841&labelColor=0b1220)
+![Grafana](https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=f5b841&labelColor=0b1220)
+![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=f5b841&labelColor=0b1220)
+![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=f5b841&labelColor=0b1220)
+![AWS](https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonaws&logoColor=f5b841&labelColor=0b1220)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=f5b841&labelColor=0b1220)
+![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=f5b841&labelColor=0b1220)
+
+## GitHub stats
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=opropriokratos&show_icons=true&count_private=true&hide_border=true&rank_icon=github&theme=dark&bg_color=0b1220&title_color=f5b841&icon_color=f5b841&text_color=dbe4f0&ring_color=f5b841" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=opropriokratos&layout=compact&langs_count=7&hide_border=true&theme=dark&bg_color=0b1220&title_color=f5b841&text_color=dbe4f0" height="165"/>
+
+</div>
 
 ## ⏱️ Coding Activity
 <!--START_SECTION:waka-->
@@ -111,7 +142,7 @@ Opus                     203 lines           ███████████�
 TypeScript               10 repos            ███████████░░░░░░░░░░░░░░   45.45 % 
 Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
 HTML                     4 repos             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+JavaScript               2 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
 PLpgSQL                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
 ```
 
@@ -133,6 +164,9 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 
 ## 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/hugomarinho93/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5b841,50:1e3a5f,100:0b1220&height=90&section=footer" width="100%"/>
+
 <!--
 **opropriokratos/opropriokratos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
