@@ -21,34 +21,34 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 97.2 kB Used in GitHub's Storage 
+> 📦 97.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,236 Contributions in the Year 2026
+> 🏆 1,250 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 7 Public Repositories 
+> 📜 8 Public Repositories 
  > 
 > 🔑 14 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                809 commits         ██████░░░░░░░░░░░░░░░░░░░   25.14 % 
-🌆 Daytime                1129 commits        █████████░░░░░░░░░░░░░░░░   35.08 % 
-🌃 Evening                1063 commits        ████████░░░░░░░░░░░░░░░░░   33.03 % 
-🌙 Night                  217 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
+🌞 Morning                816 commits         ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
+🌆 Daytime                1135 commits        █████████░░░░░░░░░░░░░░░░   35.13 % 
+🌃 Evening                1063 commits        ████████░░░░░░░░░░░░░░░░░   32.90 % 
+🌙 Night                  217 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   631 commits         █████░░░░░░░░░░░░░░░░░░░░   19.61 % 
-Tuesday                  537 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
-Wednesday                576 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
-Thursday                 463 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
-Friday                   318 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
-Saturday                 282 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 % 
-Sunday                   411 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
+Monday                   631 commits         █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Tuesday                  537 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
+Wednesday                576 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Thursday                 476 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Friday                   318 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.84 % 
+Saturday                 282 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
+Sunday                   411 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
 ```
 
 
@@ -58,53 +58,51 @@ Sunday                   411 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Other                    1 hr 29 mins        ███████████████████░░░░░░   77.77 % 
-SQL                      16 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
-TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
+Other                    1 hr 16 mins        ███████████████████░░░░░░   74.99 % 
+SQL                      16 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+TypeScript               8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
 
 🔥 Editors: 
-Claude Code              1 hr 54 mins        █████████████████████████   100.00 % 
+Claude Code              1 hr 41 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-tars                     1 hr 15 mins        ████████████████░░░░░░░░░   65.93 % 
-NORTPRIMECRED            26 mins             ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
-marca-pessoal            11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.06 % 
-book-to-skill            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+tars                     1 hr 15 mins        ███████████████████░░░░░░   74.20 % 
+NORTPRIMECRED            26 mins             ██████░░░░░░░░░░░░░░░░░░░   25.80 % 
 
 💻 Operating System: 
-Windows                  1 hr 54 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 41 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 54 mins (100.0%)
+⏱ AI Coding Time: 1 hr 41 mins (100.0%)
 
 ✍️ 203 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 578,312 Input Tokens, 108,246 Output Tokens
+🔤 364,010 Input Tokens, 75,751 Output Tokens
 
-💵 $21.54 Estimated AI Cost This Week
+💵 $18.90 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 31 AI Prompts
+🧠 4 AI Sessions, 25 AI Prompts
 
 Opus                     203 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,945 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 3,555 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               10 repos            ████████████░░░░░░░░░░░░░   47.62 % 
-HTML                     4 repos             █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
-PLpgSQL                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+TypeScript               10 repos            ███████████░░░░░░░░░░░░░░   45.45 % 
+Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
+HTML                     4 repos             █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+PLpgSQL                  1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
 ```
 
 
@@ -114,7 +112,7 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/opropriokratos/opropriokratos/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 05:16:57 UTC
+ Last Updated on 25/12/2026 05:04:55 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Projects
