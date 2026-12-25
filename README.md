@@ -10,6 +10,17 @@
 
 </div>
 
+<img src="assets/divider-pixel.png" width="100%"/>
+
+| 🕹️ Status | |
+|---|---|
+| **Classe** | NOC Analyst → SOC Analyst (em treinamento) |
+| **Guilda** | Horda 🔴 |
+| **Arma principal** | Wazuh em produção |
+| **Armas secundárias** | Zabbix · Grafana · Python |
+| **Missão atual** | Primeira vaga de SOC |
+| **Side quest** | Animes de romance 🌸 |
+
 ---
 
 NOC analyst moving into SOC. I run a production Wazuh SOC and build security tooling with Python.
@@ -43,12 +54,16 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=e63946&labelColor=1a0a12)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=e63946&labelColor=1a0a12)
 
+<img src="assets/divider-pixel.png" width="100%"/>
+
 ## GitHub stats
 
 <div align="center">
 
 <img src="https://github-stats-extended.vercel.app/api?username=opropriokratos&show_icons=true&count_private=true&hide_border=true&rank_icon=github&theme=dark&bg_color=1a0a12&title_color=ff5c8a&icon_color=ff5c8a&text_color=dbe4f0&ring_color=ff5c8a" height="165"/>
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=opropriokratos&layout=compact&langs_count=7&hide_border=true&theme=dark&bg_color=1a0a12&title_color=ff5c8a&text_color=dbe4f0" height="165"/>
+
+<img src="https://raw.githubusercontent.com/opropriokratos/opropriokratos/output/snake.svg" width="100%"/>
 
 </div>
 
