@@ -1,15 +1,25 @@
-## Hi there 👋 I'm Victor Hugo!
+Hi there 👋 I'm Victor Hugo!
+NOC analyst moving into SOC. I run a production Wazuh SOC and build security tooling with Python.
 
-🌐 NOC by day, builder by night. Networking, Python, TypeScript, Supabase — always shipping something small.
+What I work on:
+- Production Wazuh SOC: custom detection rules mapped to MITRE ATT&CK, alert triage and Linux hardening
+- SSH honeypot and AWS honeytokens that trigger Wazuh alerts
+- AWS CloudTrail logs integrated with Wazuh
+- Detection tests with Atomic Red Team
+- AI-assisted daily alert triage
 
-## Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Zabbix](https://img.shields.io/badge/-Zabbix-D40000?style=flat&logo=zabbix&logoColor=white)
-![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+Security projects on Kaggle:
+- Triaging Wazuh alerts with Gemma: SOC alert triage with fixed rules plus an open LLM, tested against Atomic Red Team attacks
+  https://www.kaggle.com/code/opropriokratos/triaging-wazuh-alerts-with-gemma
+- Detecting WhatsApp Scams in Portuguese: comparing models to detect scam messages, with an open dataset
+  https://www.kaggle.com/code/opropriokratos/detecting-whatsapp-scams-in-portuguese
+- Profile: https://www.kaggle.com/opropriokratos
+
+Open source (open pull requests):
+- Wazuh, rootcheck false positives: https://github.com/wazuh/wazuh/pull/42354
+- Wazuh, SCA check for cron.allow: https://github.com/wazuh/wazuh/pull/42320
+
+Stack: Wazuh, Zabbix, Grafana, Linux, Python, AWS, PostgreSQL, TypeScript
 
 ## ⏱️ Coding Activity
 <!--START_SECTION:waka-->
