@@ -21,7 +21,8 @@
 | **Missão atual** | Primeira vaga de SOC |
 | **Side quest** | Animes de romance 🌸 |
 
-## 🏆 Conquistas
+<h2 align="center">🏆 Conquistas</h2>
+
 ![SOC em produção](https://img.shields.io/badge/%F0%9F%9B%A1%EF%B8%8F_SOC_em_produ%C3%A7%C3%A3o-1a0a12?style=for-the-badge&labelColor=1a0a12&color=e63946)
 ![2 PRs no Wazuh](https://img.shields.io/badge/%F0%9F%94%A7_2_PRs_no_Wazuh-1a0a12?style=for-the-badge&labelColor=1a0a12&color=e63946)
 ![Honeypot ativo](https://img.shields.io/badge/%F0%9F%8D%AF_Honeypot_ativo-1a0a12?style=for-the-badge&labelColor=1a0a12&color=ff5c8a)
@@ -31,7 +32,7 @@
 
 NOC analyst moving into SOC. I run a production Wazuh SOC and build security tooling with Python.
 
-## ⚔️ What I work on
+<h2 align="center">⚔️ What I work on</h2>
 
 - Production Wazuh SOC: custom detection rules mapped to MITRE ATT&CK, alert triage and Linux hardening
 - SSH honeypot and AWS honeytokens that trigger Wazuh alerts
@@ -39,17 +40,17 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 - Detection tests with Atomic Red Team
 - AI-assisted daily alert triage
 
-## 📜 Quest log — Kaggle
+<h2 align="center">📜 Quest log — Kaggle</h2>
 
 - ✅ [Triaging Wazuh alerts with Gemma](https://www.kaggle.com/code/opropriokratos/triaging-wazuh-alerts-with-gemma): SOC alert triage with fixed rules plus an open LLM, tested against Atomic Red Team attacks
 - ✅ [Detecting WhatsApp Scams in Portuguese](https://www.kaggle.com/code/opropriokratos/detecting-whatsapp-scams-in-portuguese): comparing models to detect scam messages, with an open dataset
 
-## 📜 Quest log — Open source
+<h2 align="center">📜 Quest log — Open source</h2>
 
 - ⏳ Wazuh, rootcheck false positives: https://github.com/wazuh/wazuh/pull/42354
 - ⏳ Wazuh, SCA check for cron.allow: https://github.com/wazuh/wazuh/pull/42320
 
-## 🎒 Inventário
+<h2 align="center">🎒 Inventário</h2>
 
 **Arma principal:** ![Wazuh](https://img.shields.io/badge/Wazuh-0b1220?style=flat-square&logo=wazuh&logoColor=e63946&labelColor=1a0a12)
 
@@ -59,7 +60,7 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 
 <img src="assets/divider-pixel.png" width="100%"/>
 
-## 📊 GitHub stats
+<h2 align="center">📊 GitHub stats</h2>
 
 <div align="center">
 
@@ -70,13 +71,15 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 
 </div>
 
-## 🚀 Projects
+<h2 align="center">🚀 Projects</h2>
+
 - **[Fiber Alert](https://fiber-alert.vercel.app/)** — real-time NOC dashboard for fiber-optic incidents, geospatial map, RLS + JWT auth
 - **[Fábrica Ágil](https://agile-fabric.vercel.app/)** — multi-tenant ERP/MES, NF-e integration, RBAC, audit trail
 - **Escala SAC/NOC** — scheduling engine for support/NOC teams with conflict detection
 - **Wow Private** — full game server infra from scratch (Proxmox, MySQL, secure Edge Function proxy)
 
-## 📫 Connect
+<h2 align="center">📫 Connect</h2>
+
 [LinkedIn](https://www.linkedin.com/in/hugomarinho93/)
 
 <div align="center">
