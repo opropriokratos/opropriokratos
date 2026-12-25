@@ -1,12 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:1e3a5f,100:f5b841&height=150&section=header" width="100%"/>
+<img src="assets/banner-pixel.png" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F5B841&background=00000000&center=true&vCenter=true&width=700&lines=%24+whoami;victor+hugo+%E2%80%94+noc+analyst+moving+into+soc;%24+tail+-f+alerts.log;wazuh+detections+%C2%B7+mitre+att%26ck+%C2%B7+honeypots)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FF5C8A&background=00000000&center=true&vCenter=true&width=700&lines=%24+whoami;victor+hugo+%E2%80%94+noc+analyst+moving+into+soc;%24+tail+-f+alerts.log;wazuh+detections+%C2%B7+mitre+att%26ck+%C2%B7+honeypots)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=f5b841&labelColor=0b1220)](https://www.linkedin.com/in/hugomarinho93/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-0b1220?style=for-the-badge&logo=kaggle&logoColor=f5b841&labelColor=0b1220)](https://www.kaggle.com/opropriokratos)
-[![X](https://img.shields.io/badge/X-0b1220?style=for-the-badge&logo=x&logoColor=f5b841&labelColor=0b1220)](https://x.com/hugomarinho_v)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=ff5c8a&labelColor=1a0a12)](https://www.linkedin.com/in/hugomarinho93/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-0b1220?style=for-the-badge&logo=kaggle&logoColor=ff5c8a&labelColor=1a0a12)](https://www.kaggle.com/opropriokratos)
+[![X](https://img.shields.io/badge/X-0b1220?style=for-the-badge&logo=x&logoColor=ff5c8a&labelColor=1a0a12)](https://x.com/hugomarinho_v)
 
 </div>
 
@@ -34,21 +34,21 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 
 ## Stack
 
-![Wazuh](https://img.shields.io/badge/Wazuh-0b1220?style=flat-square&logo=wazuh&logoColor=f5b841&labelColor=0b1220)
-![Zabbix](https://img.shields.io/badge/Zabbix-0b1220?style=flat-square&logo=zabbix&logoColor=f5b841&labelColor=0b1220)
-![Grafana](https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=f5b841&labelColor=0b1220)
-![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=f5b841&labelColor=0b1220)
-![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=f5b841&labelColor=0b1220)
-![AWS](https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonaws&logoColor=f5b841&labelColor=0b1220)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=f5b841&labelColor=0b1220)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=f5b841&labelColor=0b1220)
+![Wazuh](https://img.shields.io/badge/Wazuh-0b1220?style=flat-square&logo=wazuh&logoColor=e63946&labelColor=1a0a12)
+![Zabbix](https://img.shields.io/badge/Zabbix-0b1220?style=flat-square&logo=zabbix&logoColor=e63946&labelColor=1a0a12)
+![Grafana](https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=e63946&labelColor=1a0a12)
+![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=e63946&labelColor=1a0a12)
+![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=e63946&labelColor=1a0a12)
+![AWS](https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonaws&logoColor=e63946&labelColor=1a0a12)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=e63946&labelColor=1a0a12)
+![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=e63946&labelColor=1a0a12)
 
 ## GitHub stats
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=opropriokratos&show_icons=true&count_private=true&hide_border=true&rank_icon=github&theme=dark&bg_color=0b1220&title_color=f5b841&icon_color=f5b841&text_color=dbe4f0&ring_color=f5b841" height="165"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=opropriokratos&layout=compact&langs_count=7&hide_border=true&theme=dark&bg_color=0b1220&title_color=f5b841&text_color=dbe4f0" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=opropriokratos&show_icons=true&count_private=true&hide_border=true&rank_icon=github&theme=dark&bg_color=1a0a12&title_color=ff5c8a&icon_color=ff5c8a&text_color=dbe4f0&ring_color=ff5c8a" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=opropriokratos&layout=compact&langs_count=7&hide_border=true&theme=dark&bg_color=1a0a12&title_color=ff5c8a&text_color=dbe4f0" height="165"/>
 
 </div>
 
@@ -165,7 +165,7 @@ PLpgSQL                  1 repo              █░░░░░░░░░░�
 ## 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/hugomarinho93/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f5b841,50:1e3a5f,100:0b1220&height=90&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,50:e63946,100:ff8fab&height=90&section=footer" width="100%"/>
 
 <!--
 **opropriokratos/opropriokratos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
