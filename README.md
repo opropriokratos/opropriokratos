@@ -1,4 +1,4 @@
-<img src="assets/banner-pixel.png" width="100%"/>
+<img src="assets/banner-pixel.gif" width="100%"/>
 
 <div align="center">
 
@@ -21,11 +21,17 @@
 | **Missão atual** | Primeira vaga de SOC |
 | **Side quest** | Animes de romance 🌸 |
 
+## 🏆 Conquistas
+![SOC em produção](https://img.shields.io/badge/%F0%9F%9B%A1%EF%B8%8F_SOC_em_produ%C3%A7%C3%A3o-1a0a12?style=for-the-badge&labelColor=1a0a12&color=e63946)
+![2 PRs no Wazuh](https://img.shields.io/badge/%F0%9F%94%A7_2_PRs_no_Wazuh-1a0a12?style=for-the-badge&labelColor=1a0a12&color=e63946)
+![Honeypot ativo](https://img.shields.io/badge/%F0%9F%8D%AF_Honeypot_ativo-1a0a12?style=for-the-badge&labelColor=1a0a12&color=ff5c8a)
+![Triagem com IA](https://img.shields.io/badge/%F0%9F%A4%96_Triagem_com_IA-1a0a12?style=for-the-badge&labelColor=1a0a12&color=ff5c8a)
+
 ---
 
 NOC analyst moving into SOC. I run a production Wazuh SOC and build security tooling with Python.
 
-## What I work on
+## ⚔️ What I work on
 
 - Production Wazuh SOC: custom detection rules mapped to MITRE ATT&CK, alert triage and Linux hardening
 - SSH honeypot and AWS honeytokens that trigger Wazuh alerts
@@ -33,30 +39,27 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 - Detection tests with Atomic Red Team
 - AI-assisted daily alert triage
 
-## Security projects on Kaggle
+## 📜 Quest log — Kaggle
 
-- [Triaging Wazuh alerts with Gemma](https://www.kaggle.com/code/opropriokratos/triaging-wazuh-alerts-with-gemma): SOC alert triage with fixed rules plus an open LLM, tested against Atomic Red Team attacks
-- [Detecting WhatsApp Scams in Portuguese](https://www.kaggle.com/code/opropriokratos/detecting-whatsapp-scams-in-portuguese): comparing models to detect scam messages, with an open dataset
+- ✅ [Triaging Wazuh alerts with Gemma](https://www.kaggle.com/code/opropriokratos/triaging-wazuh-alerts-with-gemma): SOC alert triage with fixed rules plus an open LLM, tested against Atomic Red Team attacks
+- ✅ [Detecting WhatsApp Scams in Portuguese](https://www.kaggle.com/code/opropriokratos/detecting-whatsapp-scams-in-portuguese): comparing models to detect scam messages, with an open dataset
 
-## Open source (open pull requests)
+## 📜 Quest log — Open source
 
-- Wazuh, rootcheck false positives: https://github.com/wazuh/wazuh/pull/42354
-- Wazuh, SCA check for cron.allow: https://github.com/wazuh/wazuh/pull/42320
+- ⏳ Wazuh, rootcheck false positives: https://github.com/wazuh/wazuh/pull/42354
+- ⏳ Wazuh, SCA check for cron.allow: https://github.com/wazuh/wazuh/pull/42320
 
-## Stack
+## 🎒 Inventário
 
-![Wazuh](https://img.shields.io/badge/Wazuh-0b1220?style=flat-square&logo=wazuh&logoColor=e63946&labelColor=1a0a12)
-![Zabbix](https://img.shields.io/badge/Zabbix-0b1220?style=flat-square&logo=zabbix&logoColor=e63946&labelColor=1a0a12)
-![Grafana](https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=e63946&labelColor=1a0a12)
-![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=e63946&labelColor=1a0a12)
-![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=e63946&labelColor=1a0a12)
-![AWS](https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonaws&logoColor=e63946&labelColor=1a0a12)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=e63946&labelColor=1a0a12)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=e63946&labelColor=1a0a12)
+**Arma principal:** ![Wazuh](https://img.shields.io/badge/Wazuh-0b1220?style=flat-square&logo=wazuh&logoColor=e63946&labelColor=1a0a12)
+
+**Escudo:** ![Zabbix](https://img.shields.io/badge/Zabbix-0b1220?style=flat-square&logo=zabbix&logoColor=e63946&labelColor=1a0a12) ![Grafana](https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=e63946&labelColor=1a0a12) ![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=e63946&labelColor=1a0a12)
+
+**Poções:** ![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=e63946&labelColor=1a0a12) ![AWS](https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonaws&logoColor=e63946&labelColor=1a0a12) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=e63946&labelColor=1a0a12) ![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=e63946&labelColor=1a0a12)
 
 <img src="assets/divider-pixel.png" width="100%"/>
 
-## GitHub stats
+## 📊 GitHub stats
 
 <div align="center">
 
@@ -75,6 +78,10 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 
 ## 📫 Connect
 [LinkedIn](https://www.linkedin.com/in/hugomarinho93/)
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=opropriokratos&label=Profile%20Views&color=ff5c8a&labelColor=1a0a12&style=for-the-badge"/>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,50:e63946,100:ff8fab&height=90&section=footer" width="100%"/>
 
