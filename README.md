@@ -77,6 +77,7 @@ NOC analyst moving into SOC. I run a production Wazuh SOC and build security too
 
 <h2 align="center">🚀 Projects</h2>
 
+- **[mcp-atendimento](https://github.com/opropriokratos/mcp-atendimento)** — MCP server in Python (FastMCP) running on AWS Lambda, with token auth, tests and an evaluation set
 - **[Fiber Alert](https://fiber-alert.vercel.app/)** — real-time NOC dashboard for fiber-optic incidents, geospatial map, RLS + JWT auth
 - **[Fábrica Ágil](https://agile-fabric.vercel.app/)** — multi-tenant ERP/MES, NF-e integration, RBAC, audit trail
 - **Escala SAC/NOC** — scheduling engine for support/NOC teams with conflict detection
