@@ -12,7 +12,7 @@
 
 <img src="assets/divider-pixel.png" width="100%"/>
 
-<p align="center"><img src="assets/status-hud.svg" alt="Status: Classe NOC Analyst para SOC Analyst (em treinamento); Guilda Horda; Arma principal Wazuh em produção; Armas secundárias Zabbix, Grafana e Python; Missão atual primeira vaga de SOC; Side quest animes de romance" width="800"></p>
+<p align="center"><img src="assets/status-hud.svg" alt="Status: Classe NOC Analyst para SOC Analyst (em treinamento); Guilda Horda; Arma principal Wazuh em produção; Armas secundárias Zabbix, Grafana e Python; Missão atual primeira vaga de SOC; Side quest animes de romance" width="560"></p>
 
 <details><summary>Status em texto</summary>
 
